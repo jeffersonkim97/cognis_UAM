@@ -7,11 +7,12 @@ readme = "README.md"
 packages = [{include = "cognis_uam"}]
 
 [tool.poetry.dependencies]
-python = "^3.10"
+python = ">=3.10,<3.13"
 geometry = "^0.0.23"
 shapely = "^2.0.1"
 matplotlib = "^3.7.1"
 ffmpeg-python = "^0.2.0"
+scipy = "^1.11.3"
 
 
 [tool.poetry.group.dev.dependencies]

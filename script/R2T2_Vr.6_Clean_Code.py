@@ -2,6 +2,7 @@
 import numpy as np
 import matplotlib.pyplot as plt
 import random as rn
+import json
 from shapely import geometry
 
 # 3D Plot
@@ -469,4 +470,9 @@ if __name__=="__main__":
     map_in['dy'] = dmap
 
     test = R2T2(x0, x1, t, vehicle, map_in)
-    RRT = test.R2T2_2D()
+    R2T2_out = test.R2T2_2D()
+
+    machine_spirit = json.dumps(R2T2_out)
+    f = open("R2T2_Result.json", "w")
+    f.write(machine_spirit)
+    f.close()
